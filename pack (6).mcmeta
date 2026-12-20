@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "description": "Sword Skin 1 | Java 1.21.11",
+    "pack_format": 75,
+    "min_format": [
+      75,
+      0
+    ],
+    "max_format": 104
+  }
+}
